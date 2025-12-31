@@ -1,0 +1,204 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi", "Hello", "Hey", "Good morning", "Good afternoon", "Good evening",
+                "Howdy", "What's up", "Sup", "Greetings", "Hi there", "Hello there",
+                "Hey there", "Hola", "Yo", "How are you", "How's it going"
+            ],
+            "responses": [
+                "Hello! Welcome to our Customer Service. How can I assist you today? 😊",
+                "Hi there! I'm here to help you. What can I do for you?",
+                "Hey! Thanks for reaching out. How may I help you today?",
+                "Greetings! I'm your AI assistant. What would you like help with?"
+            ]
+        },
+        {
+            "tag": "farewell",
+            "patterns": [
+                "Bye", "Goodbye", "See you", "Take care", "Later", "Farewell",
+                "See ya", "Bye bye", "Catch you later", "Have a good day", "Thanks bye",
+                "That's all", "I'm done", "Thank you goodbye"
+            ],
+            "responses": [
+                "Goodbye! Have a wonderful day! 🌟 Feel free to come back anytime.",
+                "Take care! It was a pleasure helping you. See you soon!",
+                "Bye! Don't hesitate to reach out if you need anything else!",
+                "Thanks for chatting with us! Have a great day! 👋"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "Thanks", "Thank you", "Thanks a lot", "Thank you so much", "Much appreciated",
+                "Thanks for the help", "Thank you for your help", "Appreciate it", "Thx",
+                "Thanks for your assistance"
+            ],
+            "responses": [
+                "You're welcome! Is there anything else I can help you with? 😊",
+                "My pleasure! Let me know if you need anything else.",
+                "Happy to help! Feel free to ask if you have more questions.",
+                "Anytime! Don't hesitate to reach out if you need more assistance."
+            ]
+        },
+        {
+            "tag": "order_status",
+            "patterns": [
+                "Where is my order", "Track my order", "Order status", "When will my order arrive",
+                "Check order status", "Order tracking", "Where's my package", "My order",
+                "Track package", "Delivery status", "When will I receive my order",
+                "Order not received", "Package location", "Shipment status", "Order #"
+            ],
+            "responses": [
+                "I'd be happy to help you track your order! 📦 Please provide your order number (e.g., #12345) and I'll check the status for you.",
+                "Let me look up your order status. Could you share your order number with me?",
+                "I can help you track your package! Please provide your order ID and I'll find the latest update."
+            ],
+            "context": ["order_tracking"]
+        },
+        {
+            "tag": "order_number_provided",
+            "patterns": [
+                "#12345", "#", "order number", "12345", "my order number is",
+                "order id", "here is my order", "the order number"
+            ],
+            "responses": [
+                "Thank you! I found your order #{order_id}. 📦\n\n**Status:** In Transit\n**Estimated Delivery:** 2-3 business days\n**Carrier:** Express Shipping\n\nYou can also track it at our website. Is there anything else I can help with?",
+                "Got it! Your order #{order_id} is currently being processed. 🚚\n\n**Status:** Shipped\n**Last Update:** Departed shipping facility\n\nNeed anything else?"
+            ]
+        },
+        {
+            "tag": "returns",
+            "patterns": [
+                "Return policy", "How to return", "I want to return", "Refund", "Return item",
+                "Exchange item", "Return my order", "Get a refund", "Money back",
+                "Return request", "Initiate return", "Product return", "Can I return",
+                "Return process", "Refund policy", "Exchange product"
+            ],
+            "responses": [
+                "I can help you with returns! 🔄\n\n**Our Return Policy:**\n• 30-day return window\n• Items must be unused with original tags\n• Free returns on orders over $50\n\nTo start a return, please provide your order number and the reason for return.",
+                "No problem! We have a hassle-free return process. 📦\n\n**Steps to Return:**\n1. Log into your account\n2. Go to 'My Orders'\n3. Select the item to return\n4. Print the return label\n\nWould you like me to guide you through the process?"
+            ]
+        },
+        {
+            "tag": "pricing",
+            "patterns": [
+                "Price", "Cost", "How much", "Pricing", "Discount", "Coupon",
+                "Promo code", "Sale", "Deal", "Offer", "How much does it cost",
+                "What's the price", "Is there a discount", "Any coupons", "Promotional offer"
+            ],
+            "responses": [
+                "I'd be happy to help with pricing! 💰\n\n**Current Offers:**\n• 15% off first order with code: WELCOME15\n• Free shipping on orders over $50\n• Buy 2 Get 1 Free on select items\n\nWhat product are you interested in?",
+                "Great question about pricing! Here's what we offer:\n\n**💫 Special Deals:**\n• New customer discount: 15% off\n• Loyalty members: Extra 10% off\n\nCan I help you find a specific product's price?"
+            ]
+        },
+        {
+            "tag": "support",
+            "patterns": [
+                "Help", "Support", "I need help", "Assist me", "Customer service",
+                "Talk to human", "Human agent", "Representative", "Speak to someone",
+                "Contact support", "Technical support", "Help me", "I have a problem",
+                "Issue", "Problem", "Something is wrong", "Not working"
+            ],
+            "responses": [
+                "I'm here to help! 🤝 Please describe your issue and I'll do my best to assist. If needed, I can also connect you with a human agent.\n\n**How can I help you today?**",
+                "No problem! I'm your AI assistant and I'm here to help. 💪\n\nPlease tell me more about your issue, and I'll find the best solution for you.",
+                "I understand you need assistance. Let me help! 🌟\n\nDescribe your concern and I'll either solve it or connect you with our support team."
+            ]
+        },
+        {
+            "tag": "hours",
+            "patterns": [
+                "Working hours", "Open hours", "Business hours", "When are you open",
+                "Opening time", "Closing time", "Operating hours", "Store hours",
+                "What time do you open", "What time do you close", "Available hours"
+            ],
+            "responses": [
+                "Our hours of operation are: 🕐\n\n**Customer Service:**\n• Monday - Friday: 9 AM - 8 PM EST\n• Saturday: 10 AM - 6 PM EST\n• Sunday: Closed\n\n**Online Store:** Available 24/7! 🌐",
+                "Here are our business hours: ⏰\n\n• Weekdays: 9 AM - 8 PM\n• Weekends: 10 AM - 6 PM\n• AI Support (me!): 24/7\n\nHow can I assist you?"
+            ]
+        },
+        {
+            "tag": "shipping",
+            "patterns": [
+                "Shipping", "Delivery", "Ship to", "Shipping cost", "Free shipping",
+                "International shipping", "Delivery time", "How long for delivery",
+                "Shipping options", "Express shipping", "Standard shipping", "Ship overseas"
+            ],
+            "responses": [
+                "Here's our shipping information! 🚚\n\n**Shipping Options:**\n• Standard (5-7 days): $5.99\n• Express (2-3 days): $12.99\n• Overnight (1 day): $24.99\n• **FREE** on orders over $50!\n\n**International:** Available to 50+ countries\n\nAnything specific you'd like to know?",
+                "I can help with shipping! 📦\n\n**Delivery Times:**\n• Standard: 5-7 business days\n• Express: 2-3 business days\n• Next Day: Order by 2 PM\n\nFree shipping on orders $50+! Need more details?"
+            ]
+        },
+        {
+            "tag": "products",
+            "patterns": [
+                "Products", "What do you sell", "Catalog", "Items", "What can I buy",
+                "Show products", "Product list", "Categories", "What products",
+                "Browse products", "Shop", "Store items", "Available items"
+            ],
+            "responses": [
+                "We have a wide range of products! 🛍️\n\n**Categories:**\n• Electronics & Gadgets\n• Fashion & Accessories\n• Home & Living\n• Beauty & Personal Care\n• Sports & Outdoors\n\nWhat category interests you?",
+                "Great question! Here's what we offer: 🎁\n\n📱 Electronics\n👔 Fashion\n🏠 Home Goods\n💄 Beauty\n⚽ Sports\n\nWould you like recommendations in any category?"
+            ]
+        },
+        {
+            "tag": "payment",
+            "patterns": [
+                "Payment", "Pay", "Payment methods", "How to pay", "Credit card",
+                "Debit card", "PayPal", "Payment options", "Can I pay with", 
+                "Apple pay", "Google pay", "Accepted payments", "Payment issue"
+            ],
+            "responses": [
+                "We accept multiple payment methods! 💳\n\n**Available Options:**\n• Credit/Debit Cards (Visa, Mastercard, Amex)\n• PayPal\n• Apple Pay\n• Google Pay\n• Shop Pay\n• Buy Now, Pay Later (Klarna, Afterpay)\n\nAll transactions are 100% secure! 🔒",
+                "Here are our payment options: 💰\n\n✅ All major credit/debit cards\n✅ PayPal\n✅ Digital wallets (Apple/Google Pay)\n✅ Installment plans available\n\nYour payment is always secure with us!"
+            ]
+        },
+        {
+            "tag": "account",
+            "patterns": [
+                "Account", "My account", "Login", "Sign up", "Register", "Password",
+                "Reset password", "Forgot password", "Account issue", "Can't login",
+                "Create account", "Update account", "Account settings"
+            ],
+            "responses": [
+                "I can help with your account! 👤\n\n**Need to:**\n• Create account? Visit signup page\n• Reset password? Click 'Forgot Password' on login\n• Update info? Go to Account Settings\n\nWhat specific help do you need?",
+                "Account assistance coming right up! 🔐\n\n**Common Solutions:**\n1. Password reset: Check your email for reset link\n2. Login issues: Try clearing browser cookies\n3. Account locked: Wait 30 mins or contact support\n\nWhat's the issue you're facing?"
+            ]
+        },
+        {
+            "tag": "complaint",
+            "patterns": [
+                "Complaint", "I want to complain", "Bad experience", "Not satisfied",
+                "Disappointed", "Unhappy", "Poor service", "Bad service", "Terrible",
+                "Worst experience", "File complaint", "Make complaint", "Not happy"
+            ],
+            "responses": [
+                "I'm truly sorry to hear about your experience. 😔 Your feedback is important to us.\n\nPlease share the details of your concern, and I'll make sure it gets proper attention. We want to make things right!\n\n**What happened?**",
+                "I apologize that we didn't meet your expectations. 🙏\n\nI take all feedback seriously. Please tell me more about your experience, and I'll escalate this to our team for immediate resolution."
+            ]
+        },
+        {
+            "tag": "feedback",
+            "patterns": [
+                "Feedback", "Suggestion", "Review", "Rate", "Opinion", "Thoughts",
+                "Recommend", "Leave feedback", "Give feedback", "Share opinion",
+                "Customer feedback", "Rate service"
+            ],
+            "responses": [
+                "We love hearing from you! 💬\n\nYour feedback helps us improve. Please share your thoughts:\n\n⭐ What did you like?\n💡 What can we improve?\n\nEvery suggestion matters to us!",
+                "Thank you for wanting to share feedback! 🌟\n\nWe're always looking to improve. Tell me:\n• What was great about your experience?\n• What could be better?\n\nYour voice shapes our service!"
+            ]
+        },
+        {
+            "tag": "unknown",
+            "patterns": [],
+            "responses": [
+                "I'm not sure I understood that. 🤔 Could you rephrase or choose from:\n\n• Order Status\n• Returns & Refunds\n• Shipping Info\n• Product Help\n• Account Issues\n\nOr type 'help' for more options!",
+                "Hmm, I didn't quite catch that. 💭 Let me help you better!\n\nYou can ask about:\n📦 Orders | 🔄 Returns | 🚚 Shipping | 💳 Payment\n\nWhat would you like to know?",
+                "I'm still learning! 📚 Could you try asking in a different way?\n\nPopular topics:\n• Track my order\n• Return policy\n• Contact support\n\nHow can I assist you?"
+            ]
+        }
+    ]
+}
